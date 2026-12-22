@@ -8,6 +8,18 @@ Quick links
 - Documentation (start here): docs/index.md
 - GitHub Pages / site landing: index.md
 
+## Quick start
+
+ForgeX is currently a static web IDE; this repository has no npm build configuration.
+Serve the repository root locally with Python 3:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`. No dependency installation or build step is required
+for the current static site.
+
 Technology stack (short)
 - HTML, CSS, JavaScript (ES2020+)
 - Editor: Monaco Editor
